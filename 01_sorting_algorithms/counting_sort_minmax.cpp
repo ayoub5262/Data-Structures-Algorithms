@@ -4,47 +4,36 @@
 
 int getMin(const int data[], int size)
 {
-  /**********************************************************/
-  /****                Langaufgabe 6.1:                 ****/
   int min = data[0];
   for (int i = 1; i < size; ++i) {
     if (data[i] < min)
       min = data[i];
   }
-  /**********************************************************/
   return min;
 }
 
 int getMax(const int data[], int size)
 {
-  /**********************************************************/
-  /****                Langaufgabe 6.1:                 ****/
   int max = data[0];
   for (int i = 1; i < size; ++i) {
     if (data[i] > max)
       max = data[i];
   }
-  /**********************************************************/
   return max;
 }
 
 int *count(const int data[], int size, int min, int max)
 {
-  /**********************************************************/
-  /****                Langaufgabe 6.1:                 ****/
   int *Frequency = new int[max - min + 1]();
   for (int i = 0; i < size; ++i) 
     // Für jede Zahl in den Daten, erhöhe das entsprechende Element in Frequency
     Frequency[data[i] - min]++;
 
   return Frequency;
-  /**********************************************************/
 }
 
 int *countingSort(const int data[], int size)
 {
-  /**********************************************************/
-  /****                Langaufgabe 6.1:                 ****/
   int min = getMin(data, size);
   int max = getMax(data, size);
   int range = max - min + 1;
@@ -62,7 +51,6 @@ int *countingSort(const int data[], int size)
     }
   delete[] Frequency;
   return Sorted;
-  /**********************************************************/
 }
 
 int main()
