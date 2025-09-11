@@ -35,14 +35,11 @@ class B2A1 {
    * @return true if and only if the array is sorted
    */
   bool isSorted(const int array[], int n) {
-    /**********************************************************/
-    /****                 Short Task 2.1:                 ****/
     for(int i=0;i<n-1;++i){
      if(array[i] > array[i+1]) return false; // If a number is greater than the next number => array not sorted  
      }
      return true;  
     }
-    /**********************************************************/
   /**
    * Insertion-Sort algorithm.
    *
@@ -50,8 +47,6 @@ class B2A1 {
    * @param size: size of array numbers
    */
   void insertionSort(int numbers[], int size) {
-    /**********************************************************/
-    /****                 Short Task 2.1:                 ****/
     compare_cnt = 0; // Set the counter for comparisons to 0
     for (int i = 1; i < size; ++i){ // Start with the second element (index 1)
         int key = numbers[i]; // Store the current element to be sorted
@@ -66,13 +61,10 @@ class B2A1 {
         // Place the current element at the correct position in the sorted range
         numbers[j + 1] = key;
     }
-    /**********************************************************/
   }
 };
 
 int main(int argc, char* argv[]) {
-  /**********************************************************/
-  /****                 Short Task 2.1:                 ****/
   B2A1 sorter;//Create object of class B2A1
   int size;
   // Check if command line arguments are present to get the array size or from standard input
@@ -124,6 +116,5 @@ int main(int argc, char* argv[]) {
   cout << "Sorting the array required " << sorter.compare_cnt << " comparisons." << endl;
 
   delete[] arr; // Free memory 
-  /**********************************************************/
   return 0;
 }
